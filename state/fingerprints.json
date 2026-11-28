@@ -4664,5 +4664,15 @@
     "last_ta": "2028-05-31",
     "last_price": 82000,
     "last_seen": "2026-11-27T12:46:34.017679+00:00"
+  },
+  "skywell|elaris be11|2023|elektro|19": {
+    "first_seen": "2026-11-28T21:04:14.777852+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/electric-cars/cbliex.html"
+    ],
+    "had_valid_ta": false,
+    "last_ta": null,
+    "last_price": 21780,
+    "last_seen": "2026-11-28T21:04:14.777852+00:00"
   }
 }
