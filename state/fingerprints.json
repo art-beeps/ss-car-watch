@@ -46,8 +46,8 @@
     ],
     "had_valid_ta": true,
     "last_ta": "2028-02-29",
-    "last_price": 29900,
-    "last_seen": "2026-09-09T11:34:10.052173+00:00"
+    "last_price": 26900,
+    "last_seen": "2026-12-02T17:36:01.022451+00:00"
   },
   "cita|marka|2026|2.0h|0": {
     "first_seen": "2026-09-09T01:17:37.251051+00:00",
@@ -1251,12 +1251,13 @@
     "first_seen": "2026-09-21T14:20:00.012197+00:00",
     "urls": [
       "https://www.ss.lv/msg/lv/transport/cars/lexus/rx/ccipgp.html",
-      "https://www.ss.lv/msg/lv/transport/cars/lexus/rx/cdmoll.html"
+      "https://www.ss.lv/msg/lv/transport/cars/lexus/rx/cdmoll.html",
+      "https://www.ss.lv/msg/lv/transport/cars/lexus/rx/cchnfc.html"
     ],
     "had_valid_ta": true,
     "last_ta": "2028-04-30",
     "last_price": 79900,
-    "last_seen": "2026-10-21T13:56:16.681936+00:00"
+    "last_seen": "2026-12-02T17:36:01.022451+00:00"
   },
   "audi|a4|2000|2.5d|365": {
     "first_seen": "2026-09-21T14:20:00.012197+00:00",
@@ -4684,5 +4685,25 @@
     "last_ta": "2027-04-30",
     "last_price": 29800,
     "last_seen": "2026-11-29T10:39:45.337842+00:00"
+  },
+  "cita|marka|2026|1.5|20": {
+    "first_seen": "2026-12-02T17:36:01.022451+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/others/cgibmd.html"
+    ],
+    "had_valid_ta": true,
+    "last_ta": "2029-02-28",
+    "last_price": 33900,
+    "last_seen": "2026-12-02T17:36:01.022451+00:00"
+  },
+  "cita|marka|2026|plug-in|0": {
+    "first_seen": "2026-12-02T17:36:01.022451+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/others/bpdxgc.html"
+    ],
+    "had_valid_ta": true,
+    "last_ta": "2029-02-28",
+    "last_price": 38000,
+    "last_seen": "2026-12-02T17:36:01.022451+00:00"
   }
 }
