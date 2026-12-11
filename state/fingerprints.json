@@ -1323,12 +1323,13 @@
     "first_seen": "2026-09-21T19:34:29.827790+00:00",
     "urls": [
       "https://www.ss.lv/msg/lv/transport/cars/toyota/c-hr/cblmjh.html",
-      "https://www.ss.lv/msg/lv/transport/cars/toyota/c-hr/boopcg.html"
+      "https://www.ss.lv/msg/lv/transport/cars/toyota/c-hr/boopcg.html",
+      "https://www.ss.lv/msg/lv/transport/cars/toyota/c-hr/ccjkol.html"
     ],
     "had_valid_ta": true,
-    "last_ta": "2028-12-31",
-    "last_price": 37990,
-    "last_seen": "2026-10-21T07:48:26.765398+00:00"
+    "last_ta": "2029-02-28",
+    "last_price": 36512,
+    "last_seen": "2026-12-11T03:38:07.284001+00:00"
   },
   "vw|id5 gtx|2023|elektro|108": {
     "first_seen": "2026-09-22T07:47:20.823154+00:00",
