@@ -793,8 +793,8 @@
     ],
     "had_valid_ta": true,
     "last_ta": "2028-08-31",
-    "last_price": 43900,
-    "last_seen": "2026-12-08T20:36:03.812889+00:00"
+    "last_price": 41700,
+    "last_seen": "2026-12-11T21:04:15.484718+00:00"
   },
   "mg|mg4|2023|elektro|65": {
     "first_seen": "2026-09-15T21:29:53.617656+00:00",
@@ -4737,5 +4737,15 @@
     "last_ta": "2028-04-30",
     "last_price": 49990,
     "last_seen": "2026-12-09T21:22:55.867323+00:00"
+  },
+  "toyota|rav 4|2026|2.5h|2": {
+    "first_seen": "2026-12-11T21:04:15.484718+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/toyota/rav-4/eflkm.html"
+    ],
+    "had_valid_ta": true,
+    "last_ta": "2029-02-28",
+    "last_price": 50990,
+    "last_seen": "2026-12-11T21:04:15.484718+00:00"
   }
 }
