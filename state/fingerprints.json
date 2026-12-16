@@ -3223,8 +3223,8 @@
     ],
     "had_valid_ta": false,
     "last_ta": null,
-    "last_price": 5100,
-    "last_seen": "2026-10-26T20:01:36.238914+00:00"
+    "last_price": 5000,
+    "last_seen": "2026-12-16T12:34:47.607446+00:00"
   },
   "mg|zs ev|2023|elektro|41": {
     "first_seen": "2026-10-26T20:01:36.238914+00:00",
@@ -4757,5 +4757,15 @@
     "last_ta": null,
     "last_price": 18800,
     "last_seen": "2026-12-16T01:23:20.022669+00:00"
+  },
+  "volkswagen|tiguan|2025|1.5h|31": {
+    "first_seen": "2026-12-16T12:34:47.607446+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/volkswagen/tiguan/cfefjj.html"
+    ],
+    "had_valid_ta": true,
+    "last_ta": "2028-05-31",
+    "last_price": 33950,
+    "last_seen": "2026-12-16T12:34:47.607446+00:00"
   }
 }
