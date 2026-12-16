@@ -4747,5 +4747,15 @@
     "last_ta": "2029-02-28",
     "last_price": 50990,
     "last_seen": "2026-12-11T21:04:15.484718+00:00"
+  },
+  "maxus|euniq6|2022|elektro|127": {
+    "first_seen": "2026-12-16T01:23:20.022669+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/electric-cars/cbmobg.html"
+    ],
+    "had_valid_ta": false,
+    "last_ta": null,
+    "last_price": 18800,
+    "last_seen": "2026-12-16T01:23:20.022669+00:00"
   }
 }
