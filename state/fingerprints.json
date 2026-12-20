@@ -4779,5 +4779,15 @@
     "last_ta": "2029-02-28",
     "last_price": 43500,
     "last_seen": "2026-12-19T14:21:54.052707+00:00"
+  },
+  "tesla|3|2025|elektro|10": {
+    "first_seen": "2026-12-20T22:34:26.972032+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/electric-cars/cxbkxc.html"
+    ],
+    "had_valid_ta": false,
+    "last_ta": null,
+    "last_price": 220,
+    "last_seen": "2026-12-20T22:34:26.972032+00:00"
   }
 }
