@@ -1494,7 +1494,7 @@
     "had_valid_ta": true,
     "last_ta": "2027-08-31",
     "last_price": 29000,
-    "last_seen": "2026-12-08T08:18:53.813939+00:00"
+    "last_seen": "2026-12-23T23:15:21.202296+00:00"
   },
   "gw|ora funky cat|2023|elektro|28": {
     "first_seen": "2026-09-23T17:14:44.750476+00:00",
@@ -4706,9 +4706,9 @@
       "https://www.ss.lv/msg/lv/transport/cars/others/bpdxgc.html"
     ],
     "had_valid_ta": true,
-    "last_ta": "2029-02-28",
+    "last_ta": "2028-07-31",
     "last_price": 38000,
-    "last_seen": "2026-12-02T17:36:01.022451+00:00"
+    "last_seen": "2026-12-23T23:15:21.202296+00:00"
   },
   "skoda|kodiaq|2025|1.5h|56": {
     "first_seen": "2026-12-08T20:36:03.812889+00:00",
@@ -4727,8 +4727,8 @@
     ],
     "had_valid_ta": true,
     "last_ta": "2028-05-31",
-    "last_price": 33000,
-    "last_seen": "2026-12-09T21:22:55.867323+00:00"
+    "last_price": 32700,
+    "last_seen": "2026-12-23T23:15:21.202296+00:00"
   },
   "ford|ranger|2026|2.3h|34": {
     "first_seen": "2026-12-09T21:22:55.867323+00:00",
