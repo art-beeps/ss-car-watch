@@ -4799,5 +4799,15 @@
     "last_ta": "2028-05-31",
     "last_price": 33950,
     "last_seen": "2026-12-23T10:28:40.810718+00:00"
+  },
+  "kia|sorento|2025|1.6h|51": {
+    "first_seen": "2026-12-28T22:43:59.656970+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/kia/sorento/dpopo.html"
+    ],
+    "had_valid_ta": true,
+    "last_ta": "2029-01-31",
+    "last_price": 44000,
+    "last_seen": "2026-12-28T22:43:59.656970+00:00"
   }
 }
