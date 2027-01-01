@@ -4809,5 +4809,15 @@
     "last_ta": "2029-01-31",
     "last_price": 44000,
     "last_seen": "2026-12-28T22:43:59.656970+00:00"
+  },
+  "skoda|kodiaq|2025|1.5h|29": {
+    "first_seen": "2027-01-01T20:05:22.432134+00:00",
+    "urls": [
+      "https://www.ss.lv/msg/lv/transport/cars/skoda/kodiaq/bplhlo.html"
+    ],
+    "had_valid_ta": true,
+    "last_ta": "2028-09-30",
+    "last_price": 39900,
+    "last_seen": "2027-01-01T20:05:22.432134+00:00"
   }
 }
